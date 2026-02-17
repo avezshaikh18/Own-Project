@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f3f6fb;
+}
+
+.app-grid {
+  display: grid;
+  gap: 20px;
+  padding: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* NIGHT CARD */
+.night {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+/* GRADIENT */
+.gradient-blue {
+  background: linear-gradient(135deg, #1e90ff, #0061ff);
+  color: white;
+}
+
+/* BUTTONS */
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-blue {
+  background: #1e90ff;
+  color: white;
+}
+
+.btn-green {
+  background: #28a745;
+  color: white;
+}
+
+.btn-red {
+  background: #ff3b3b;
+  color: white;
+}
+
+.full {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.small {
+  padding: 6px 10px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.location-box {
+  background: #f0f4f9;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.ride-item {
+  background: #f8f9fc;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.confirm-box {
+  background: rgba(255,255,255,0.1);
+  padding: 12px;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+.page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  padding: 30px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  max-width: 400px;
+  width: 100%;
+}
